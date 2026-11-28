@@ -1,0 +1,1 @@
+# odoo-accounting-fundamentals-implementation
